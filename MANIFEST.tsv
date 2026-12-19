@@ -1,0 +1,6 @@
+# Hugging Face dataset InfiX-ai/omniact_grounding_filtered, revision 15231aa1fccdb6b38a74acd3e5355f8ffc258877, listed 2026-12-18
+path	bytes	sha256	check	stored_as	url
+.gitattributes	2461	-	not-copied	-	https://huggingface.co/datasets/InfiX-ai/omniact_grounding_filtered/resolve/15231aa1fccdb6b38a74acd3e5355f8ffc258877/.gitattributes
+README.md	2124	85938ac99234302cc91af9c0cafa4498306d882707b6a724bee18bb4fb735a38	size+hf-git-blob-sha1-verified	omniact_grounding_filtered	https://huggingface.co/datasets/InfiX-ai/omniact_grounding_filtered/resolve/15231aa1fccdb6b38a74acd3e5355f8ffc258877/README.md
+omniact_filtered_train.parquet	2186478419	7c755866dfebb6f7ea2e5f2014345e40b4ba8e3a0cfdad9d5d978c93d37d614f	size+hf-lfs-sha256-verified	omniact_grounding_filtered	https://huggingface.co/datasets/InfiX-ai/omniact_grounding_filtered/resolve/15231aa1fccdb6b38a74acd3e5355f8ffc258877/omniact_filtered_train.parquet
+omniact_filtered_val.parquet	260787894	c68642d9f40d0d54def0c18b53342a07dbda56e7a067e7f58f13d9001426a3d0	size+hf-lfs-sha256-verified	omniact_grounding_filtered	https://huggingface.co/datasets/InfiX-ai/omniact_grounding_filtered/resolve/15231aa1fccdb6b38a74acd3e5355f8ffc258877/omniact_filtered_val.parquet
